@@ -1,0 +1,37 @@
+app.py :
+
+
+ cd"C:\Users\Avita\Downloads\AGRICULTURE TOOL py"
+.\.venv\Scripts\python.exe .\start_simple.py
+#
+ or use the py launcher
+
+py -3 .\start_simple.py
+
+
+to stop ctrl+C
+
+
+frontend:
+
+cd "C:\Users\Avita\Downloads\AGRICULTURE TOOL py"
+.\.venv\Scripts\Activate.ps1
+python -m streamlit run .\agritools_app.py --server.port 8501 --server.headless true
+
+
+
+
+backend:
+cd "C:\Users\Avita\Downloads\AGRICULTURE TOOL py"
+.\.venv\Scripts\Activate.ps1
+python -m uvicorn agritools_app:app --host 127.0.0.1 --port 5000 --log-level info
+
+
+Create venv, activate, install requirements, run starter:
+cd "C:\Users\Avita\Downloads\AGRICULTURE TOOL py"
+python -m venv .venv
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r .\requirements.txt
+python .\start_simple.py
